@@ -7,3 +7,5 @@ Entry for [Bitcoin Prediction Price Tomorrow](https://make.fun/bounty/u-keen-pik
 # Bitcoin Prediction Price Tomorrow
 
 A one-line text entry: a Python program that writes the entry text to /output/entry.txt.
+
+The entry calls Bitcoin's close on 6 December 2026 at $47,150 — the 50% retracement of the $3.7B liquidation flush from $52,800 to $41,541 — with a stated invalidation below $44,000.

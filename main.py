@@ -1,0 +1,1 @@
+open("/output/entry.txt","w").write('$46,200. After the $3.7B liquidation flush to $41,541 and a Fear & Greed reading of 9, oversold BTC bounces as shorts cover into the weekend. Wrong on a daily close below $41,500 — then $38,000 is next.')
